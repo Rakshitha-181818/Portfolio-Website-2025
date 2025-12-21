@@ -1,737 +1,523 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio of a Full Stack Developer specializing in Frontend and Backend technologies, showcasing projects, internships, and technical skills."
-    />
-    <title>Portfolio | Full Stack Developer</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-  </head>
 
-  <body>
-    <!-- Header -->
-    <header class="header" id="header">
-      <nav class="nav container">
-        <a href="#home" class="nav-logo">
-          <span class="logo-text">Portfolio</span>
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of a Full Stack Developer specializing in Frontend and Backend technologies, showcasing projects, internships, and technical skills." />
+  <title>Portfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+</head>
 
-        <div class="nav-menu" id="nav-menu">
-          <ul class="nav-list">
-            <li class="nav-item">
-              <a href="#home" class="nav-link active">Home</a>
-            </li>
-            <li class="nav-item">
-              <a href="#about" class="nav-link">About</a>
-            </li>
-            <li class="nav-item">
-              <a href="#skills" class="nav-link">Skills</a>
-            </li>
-            <li class="nav-item">
-              <a href="#projects" class="nav-link">Projects</a>
-            </li>
-            <li class="nav-item">
-              <a href="#experience" class="nav-link">Experience</a>
-            </li>
-            <li class="nav-item">
-              <a href="#education" class="nav-link">Education</a>
-            </li>
-            <li class="nav-item">
-              <a href="#contact" class="nav-link">Contact</a>
-            </li>
-          </ul>
-          <div class="nav-close" id="nav-close">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <line x1="18" y1="6" x2="6" y2="18"></line>
-              <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-          </div>
-        </div>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">Portfolio</span>
+      </a>
 
-        <div class="nav-toggle" id="nav-toggle">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+      <input type="checkbox" id="nav-toggle-checkbox" class="nav-toggle-checkbox" />
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#experience" class="nav-link">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a href="#education" class="nav-link">Education</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <label for="nav-toggle-checkbox" class="nav-close" id="nav-close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
-        </div>
-      </nav>
-    </header>
+        </label>
+      </div>
 
-    <!-- Main Content -->
-    <main class="main">
-      <!-- Hero Section -->
-      <section class="hero section" id="home">
-        <div class="hero-container container">
-          <div class="hero-content">
-            <div class="hero-text">
-              <h1 class="hero-title">Hi I am Rakshitha R</h1>
-              <p class="hero-description">
-                Seeking a challenging position in technical field to leverage my
-                expertise in frontend and backend technologies. Aiming to
-                contribute to innovative projects at the intersection of
-                practical problem-solving.
-              </p>
-              <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-              </div>
-            </div>
-            <div class="hero-image">
-              <div class="hero-blob"></div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <label for="nav-toggle-checkbox" class="nav-toggle" id="nav-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+    </nav>
+  </header>
 
-      <!-- About Section -->
-      <section class="about section" id="about">
-        <div class="container">
-          <h2 class="section-title">About Me</h2>
-          <div class="about-content">
-            <p class="about-text">
-              I am a passionate Full Stack Developer with a strong foundation in
-              both frontend and backend technologies. With hands-on experience
-              in building scalable web applications, I specialize in creating
-              seamless user experiences and robust server-side solutions. My
-              journey includes internships at leading tech companies where I've
-              worked with cutting-edge technologies like MERN stack, Java full
-              stack, and Python data analytics.
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-container container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">Hi I am Rakshitha R</h1>
+            <p class="hero-description">
+              Seeking a challenging position in technical field to leverage my
+              expertise in frontend and backend technologies. Aiming to
+              contribute to innovative projects at the intersection of
+              practical problem-solving.
             </p>
-            <p class="about-text">
-              Currently pursuing my Bachelor's in Engineering with a CGPA of
-              9.0, I'm committed to continuous learning and staying updated with
-              the latest industry trends. I thrive on solving complex problems
-              and building innovative solutions that make a real-world impact.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Skills Section -->
-      <section class="skills section" id="skills">
-        <div class="container">
-          <h2 class="section-title">Technical Skills</h2>
-          <div class="skills-container">
-            <div class="skill-category">
-              <div class="skill-category-header">
-                <div class="skill-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </div>
-                <h3 class="skill-category-title">Frontend Technologies</h3>
-              </div>
-              <div class="skill-tags">
-                <span class="skill-tag">HTML</span>
-                <span class="skill-tag">CSS</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">Bootstrap</span>
-                <span class="skill-tag">React.js</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <div class="skill-category-header">
-                <div class="skill-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect
-                      x="2"
-                      y="2"
-                      width="20"
-                      height="8"
-                      rx="2"
-                      ry="2"
-                    ></rect>
-                    <rect
-                      x="2"
-                      y="14"
-                      width="20"
-                      height="8"
-                      rx="2"
-                      ry="2"
-                    ></rect>
-                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
-                  </svg>
-                </div>
-                <h3 class="skill-category-title">Backend Technologies</h3>
-              </div>
-              <div class="skill-tags">
-                <span class="skill-tag">Java</span>
-                <span class="skill-tag">Python</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <div class="skill-category-header">
-                <div class="skill-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                  </svg>
-                </div>
-                <h3 class="skill-category-title">Database Systems</h3>
-              </div>
-              <div class="skill-tags">
-                <span class="skill-tag">MySQL</span>
-                <span class="skill-tag">PostgreSQL</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <div class="skill-category-header">
-                <div class="skill-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 class="skill-category-title">Productivity Tools</h3>
-              </div>
-              <div class="skill-tags">
-                <span class="skill-tag">MS Word</span>
-                <span class="skill-tag">MS Excel</span>
-                <span class="skill-tag">MS PowerPoint</span>
-              </div>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Get in Touch</a>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section class="projects section" id="projects">
-        <div class="container">
-          <h2 class="section-title">Featured Projects</h2>
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
-                    ></path>
-                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                  </svg>
-                </div>
-                <h3 class="project-title">Hostel Management System</h3>
-              </div>
-              <p class="project-description">
-                This system reduces the manual work required to manage paperwork
-                and proves the reliability of the system. Built with a focus on
-                efficiency and user experience.
-              </p>
-              <div class="project-tech">
-                <span class="tech-badge">HTML</span>
-                <span class="tech-badge">CSS</span>
-                <span class="tech-badge">JavaScript</span>
-                <span class="tech-badge">PHP</span>
-                <span class="tech-badge">MySQL</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="9" cy="21" r="1"></circle>
-                    <circle cx="20" cy="21" r="1"></circle>
-                    <path
-                      d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 class="project-title">E-Commerce Website - ShopCo</h3>
-              </div>
-              <p class="project-description">
-                Designed and developed ShopCo, an e-commerce platform that
-                enables users to browse, search, and purchase products online.
-                The system supports user authentication, product catalog
-                management, shopping cart functionality, and secure order
-                placement.
-              </p>
-              <div class="project-tech">
-                <span class="tech-badge">JavaScript</span>
-                <span class="tech-badge">React.js</span>
-                <span class="tech-badge">MongoDB</span>
-                <span class="tech-badge">Node.js</span>
-                <span class="tech-badge">Express.js</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
-                    ></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                  </svg>
-                </div>
-                <h3 class="project-title">Tour Management System</h3>
-              </div>
-              <p class="project-description">
-                A web app for agencies to create and manage tours, and for users
-                to browse, book, and pay. Features listings, bookings, and admin
-                dashboard, all with a smooth React UI.
-              </p>
-              <div class="project-tech">
-                <span class="tech-badge">HTML</span>
-                <span class="tech-badge">JavaScript</span>
-                <span class="tech-badge">React.js</span>
-              </div>
-            </article>
+          <div class="hero-image">
+            <div class="hero-blob"></div>
           </div>
-        </div>
-      </section>
-
-      <!-- Experience Section -->
-      <section class="experience section" id="experience">
-        <div class="container">
-          <h2 class="section-title">Professional Experience</h2>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <div class="timeline-date">Mar 2025 - Aug 2025</div>
-                <h3 class="timeline-title">MERN Stack Development</h3>
-                <h4 class="timeline-company">Dyashin TechnoSoft Pvt Ltd</h4>
-                <p class="timeline-description">
-                  Developed and deployed web applications using MongoDB,
-                  Express.js, React.js, and Node.js. Implemented CRUD
-                  operations, user authentication, and responsive UI design.
-                </p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <div class="timeline-date">Oct 2023 - Nov 2023</div>
-                <h3 class="timeline-title">Java Full Stack Development</h3>
-                <h4 class="timeline-company">
-                  Colt Assist and Ultinity Technologies Pvt Ltd
-                </h4>
-                <p class="timeline-description">
-                  Gained hands-on experience in building full-stack web
-                  applications using Java, HTML, CSS, and JavaScript. Involved
-                  in backend API integration, debugging, and database
-                  management.
-                </p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <div class="timeline-date">Sep 2022 - Oct 2022</div>
-                <h3 class="timeline-title">
-                  Python Programming with Data Analytics
-                </h3>
-                <h4 class="timeline-company">IPEC Solution Pvt Ltd</h4>
-                <p class="timeline-description">
-                  Worked on data analysis using Python libraries such as Pandas,
-                  NumPy, and Matplotlib. Developed scripts for data cleaning,
-                  visualization, and report generation to support business
-                  insights.
-                </p>
-              </div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <div class="timeline-date">Oct 2025 - Present</div>
-                <h3 class="timeline-title">Java Full Stack Development</h3>
-                <h4 class="timeline-company">Tap Academy</h4>
-                <p class="timeline-description">
-                  Learning an Java fullstack development with hands-on projects
-                  and real-world applications. Gaining expertise in Java, Spring
-                  Boot,herbernet , MySql and Frontend technologies like HTML,
-                  CSS, JavaScript and React.js.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Education Section -->
-      <section class="education section" id="education">
-        <div class="container">
-          <h2 class="section-title">Education</h2>
-          <div class="education-grid">
-            <div class="education-card">
-              <div class="education-icon">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="32"
-                  height="32"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
-              </div>
-              <h3 class="education-degree">Bachelor's of Engineering</h3>
-              <h4 class="education-institution">City Engineering College</h4>
-              <div class="education-details">
-                <span class="education-year">2021 - 2025</span>
-                <span class="education-location">Bengaluru, India</span>
-              </div>
-              <div class="education-grade">CGPA: 9.0</div>
-            </div>
-
-            <div class="education-card">
-              <div class="education-icon">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="32"
-                  height="32"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                  <path
-                    d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
-                  ></path>
-                </svg>
-              </div>
-              <h3 class="education-degree">Pre-University Education</h3>
-              <h4 class="education-institution">Govt PU College</h4>
-              <div class="education-details">
-                <span class="education-year">2021</span>
-                <span class="education-location">Sagar, India</span>
-              </div>
-              <div class="education-grade">Grade: 83.33%</div>
-            </div>
-
-            <div class="education-card">
-              <div class="education-icon">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="32"
-                  height="32"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                  <path
-                    d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
-                  ></path>
-                </svg>
-              </div>
-              <h3 class="education-degree">Secondary Education</h3>
-              <h4 class="education-institution">
-                Amar Jyothi English Medium High School
-              </h4>
-              <div class="education-details">
-                <span class="education-year">2019</span>
-                <span class="education-location">Halesoraba, India</span>
-              </div>
-              <div class="education-grade">Grade: 85.92%</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section class="contact section" id="contact">
-        <div class="container">
-          <h2 class="section-title">Get In Touch</h2>
-          <div class="contact-content">
-            <p class="contact-text">
-              I'm currently seeking opportunities to work on innovative
-              projects. Feel free to reach out if you'd like to collaborate or
-              discuss potential opportunities!
-            </p>
-            <div class="contact-info">
-              <a href="mailto:rakshitharr49@gmail.com" class="contact-link">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                  ></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-                <span>rakshitharr49@gmail.com</span>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/rakshitha-r-8525942a6/"
-                class="contact-link"
-                target="_blank"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                  ></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-                <span>LinkedIn Profile</span>
-              </a>
-              <a
-                href="https://github.com/Rakshitha-181818/"
-                class="contact-link"
-                target="_blank"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                  ></path>
-                </svg>
-                <span>GitHub Profile</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-section">
-            <h3 class="footer-title">About</h3>
-            <p class="footer-text">
-              Full Stack Developer passionate about creating innovative web
-              solutions with modern technologies.
-            </p>
-          </div>
-          <div class="footer-section">
-            <h3 class="footer-title">Quick Links</h3>
-            <ul class="footer-links">
-              <li><a href="#home">Home</a></li>
-              <li><a href="#skills">Skills</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#experience">Experience</a></li>
-            </ul>
-          </div>
-          <div class="footer-section">
-            <h3 class="footer-title">Connect</h3>
-            <div class="footer-social">
-              <a
-                href="https://linkedin.com/in/rakshitha-r-8525942a6/"
-                target="_blank"
-                class="social-link"
-                aria-label="LinkedIn"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                  ></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-              </a>
-              <a
-                href="https://github.com/Rakshitha-181818"
-                target="_blank"
-                class="social-link"
-                aria-label="GitHub"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                  ></path>
-                </svg>
-              </a>
-              <a
-                href="mailto:rakshitharr49@gmail.com"
-                class="social-link"
-                aria-label="Email"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                  ></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2025 Portfolio. All rights reserved.</p>
         </div>
       </div>
-    </footer>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <p class="about-text">
+            I am a passionate Full Stack Developer with a strong foundation in
+            both frontend and backend technologies. With hands-on experience
+            in building scalable web applications, I specialize in creating
+            seamless user experiences and robust server-side solutions. My
+            journey includes internships at leading tech companies where I've
+            worked with cutting-edge technologies like MERN stack, Java full
+            stack, and Python data analytics.
+          </p>
+          <p class="about-text">
+            Currently pursuing my Bachelor's in Engineering with a CGPA of
+            9.0, I'm committed to continuous learning and staying updated with
+            the latest industry trends. I thrive on solving complex problems
+            and building innovative solutions that make a real-world impact.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-container">
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Frontend Technologies</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">React.js</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Backend Technologies</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Database Systems</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                  </path>
+                </svg>
+              </div>
+              <h3 class="skill-category-title">Productivity Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MS Word</span>
+              <span class="skill-tag">MS Excel</span>
+              <span class="skill-tag">MS PowerPoint</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <h3 class="project-title">Hostel Management System</h3>
+            </div>
+            <p class="project-description">
+              This system reduces the manual work required to manage paperwork
+              and proves the reliability of the system. Built with a focus on
+              efficiency and user experience.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+              </div>
+              <h3 class="project-title">E-Commerce Website - ShopCo</h3>
+            </div>
+            <p class="project-description">
+              Designed and developed ShopCo, an e-commerce platform that
+              enables users to browse, search, and purchase products online.
+              The system supports user authentication, product catalog
+              management, shopping cart functionality, and secure order
+              placement.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">React.js</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express.js</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h3 class="project-title">Tour Management System</h3>
+            </div>
+            <p class="project-description">
+              A web app for agencies to create and manage tours, and for users
+              to browse, book, and pay. Features listings, bookings, and admin
+              dashboard, all with a smooth React UI.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">React.js</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Mar 2025 - Aug 2025</div>
+              <h3 class="timeline-title">MERN Stack Development</h3>
+              <h4 class="timeline-company">Dyashin TechnoSoft Pvt Ltd</h4>
+              <p class="timeline-description">
+                Developed and deployed web applications using MongoDB,
+                Express.js, React.js, and Node.js. Implemented CRUD
+                operations, user authentication, and responsive UI design.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Oct 2023 - Nov 2023</div>
+              <h3 class="timeline-title">Java Full Stack Development</h3>
+              <h4 class="timeline-company">
+                Colt Assist and Ultinity Technologies Pvt Ltd
+              </h4>
+              <p class="timeline-description">
+                Gained hands-on experience in building full-stack web
+                applications using Java, HTML, CSS, and JavaScript. Involved
+                in backend API integration, debugging, and database
+                management.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Sep 2022 - Oct 2022</div>
+              <h3 class="timeline-title">
+                Python Programming with Data Analytics
+              </h3>
+              <h4 class="timeline-company">IPEC Solution Pvt Ltd</h4>
+              <p class="timeline-description">
+                Worked on data analysis using Python libraries such as Pandas,
+                NumPy, and Matplotlib. Developed scripts for data cleaning,
+                visualization, and report generation to support business
+                insights.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Oct 2025 - Present</div>
+              <h3 class="timeline-title">Java Full Stack Development</h3>
+              <h4 class="timeline-company">Tap Academy</h4>
+              <p class="timeline-description">
+                Learning an Java fullstack development with hands-on projects
+                and real-world applications. Gaining expertise in Java, Spring
+                Boot,herbernet , MySql and Frontend technologies like HTML,
+                CSS, JavaScript and React.js.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid">
+          <div class="education-card">
+            <div class="education-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3 class="education-degree">Bachelor's of Engineering</h3>
+            <h4 class="education-institution">City Engineering College</h4>
+            <div class="education-details">
+              <span class="education-year">2021 - 2025</span>
+              <span class="education-location">Bengaluru, India</span>
+            </div>
+            <div class="education-grade">CGPA: 9.0</div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3 class="education-degree">Pre-University Education</h3>
+            <h4 class="education-institution">Govt PU College</h4>
+            <div class="education-details">
+              <span class="education-year">2021</span>
+              <span class="education-location">Sagar, India</span>
+            </div>
+            <div class="education-grade">Grade: 83.33%</div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3 class="education-degree">Secondary Education</h3>
+            <h4 class="education-institution">
+              Amar Jyothi English Medium High School
+            </h4>
+            <div class="education-details">
+              <span class="education-year">2019</span>
+              <span class="education-location">Halesoraba, India</span>
+            </div>
+            <div class="education-grade">Grade: 85.92%</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <p class="contact-text">
+            I'm currently seeking opportunities to work on innovative
+            projects. Feel free to reach out if you'd like to collaborate or
+            discuss potential opportunities!
+          </p>
+          <div class="contact-info">
+            <a href="mailto:rakshitharr49@gmail.com" class="contact-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>rakshitharr49@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rakshitha-r-8525942a6/" class="contact-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://github.com/Rakshitha-181818/" class="contact-link" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+              <span>GitHub Profile</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-title">About</h3>
+          <p class="footer-text">
+            Full Stack Developer passionate about creating innovative web
+            solutions with modern technologies.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Connect</h3>
+          <div class="footer-social">
+            <a href="https://linkedin.com/in/rakshitha-r-8525942a6/" target="_blank" class="social-link"
+              aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://github.com/Rakshitha-181818" target="_blank" class="social-link" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+            </a>
+            <a href="mailto:rakshitharr49@gmail.com" class="social-link" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Portfolio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+
 </html>
